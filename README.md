@@ -48,7 +48,7 @@ Aucune donnée saisie dans le formulaire n'est envoyée à Umami.
 
 ## Contenu
 
-- 9 pages HTML principales, organisées en deux espaces : Sportifs (`sportifs.html`, Trace d’Exploit, Hexarun) et Organisateurs (`organisateurs.html`, Trophées & médailles, Gravure live). L’accueil sert d’aiguillage. et une page de maintenance
+- 9 pages HTML principales, organisées en deux espaces : Sportifs (`sportifs.html`, Trace d’Exploit, Hexarun) et Organisateurs (`organisateurs.html`, Trophées & médailles, Gravure live). L’accueil sert d’aiguillage. Plus une page de maintenance.
 - feuilles de styles complètes
 - 19 images WebP
 - navigation et galerie filtrable
