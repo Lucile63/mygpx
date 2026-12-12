@@ -48,7 +48,7 @@ Aucune donnée saisie dans le formulaire n'est envoyée à Umami.
 
 ## Contenu
 
-- 6 pages HTML principales et une page de maintenance
+- 7 pages HTML principales (dont la page Gravure live pour les organisateurs) et une page de maintenance
 - feuilles de styles complètes
 - 19 images WebP
 - navigation et galerie filtrable
